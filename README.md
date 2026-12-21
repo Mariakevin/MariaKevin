@@ -35,18 +35,6 @@ Most of what I build sits across three connected layers. I like finding out what
 
 My favourite problems live at the intersections: a model that needs a better interface, a product that needs a more reliable system, or a useful idea that has to run on ordinary hardware.
 
-## What I work with
-
-I choose tools by the problem, not by habit. This is what is actually in my repositories.
-
-| Area | Tools | Used in |
-| :-- | :-- | :-- |
-| Applied ML | PyTorch, ONNX Runtime, OpenCV, Grad-CAM, ensembles, test-time augmentation | FundusNet |
-| Backend | Django, FastAPI, Pydantic, Gunicorn, REST APIs | FundusNet, InternMatch AI |
-| Frontend | React, TypeScript, Vite; Tailwind CSS, shadcn/ui and Recharts in FinAI; hand-written CSS design tokens in InternMatch AI | FinAI, InternMatch AI |
-| Data and AI services | Supabase (PostgreSQL, Auth, Edge Functions), Google Gemini API | FinAI |
-| Native and systems | Linux, GTK4, D-Bus, WPF, Kotlin | LedgePill |
-| Quality and delivery | Docker, GitHub Actions, Ruff, pre-commit, unittest | FundusNet, InternMatch AI |
 
 ## Currently exploring
 
