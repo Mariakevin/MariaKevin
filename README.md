@@ -9,15 +9,6 @@
   machine learning, thoughtful products and the systems that hold them up.
 </p>
 
-<p align="center">
-  <a href="#the-idea">The idea</a> &nbsp;·&nbsp;
-  <a href="#software-that-shows-its-work">What connects my work</a> &nbsp;·&nbsp;
-  <a href="#selected-builds">Selected builds</a> &nbsp;·&nbsp;
-  <a href="#what-i-work-with">Tools</a> &nbsp;·&nbsp;
-  <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
-  <a href="#connect">Connect</a>
-</p>
-
 ## The idea
 
 Most of what I build sits across three connected layers. I like finding out what happens when they are designed together instead of treated as separate disciplines.
